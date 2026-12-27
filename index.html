@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171310">
+<title>Our Little Miracle — A Love Story, Imagined</title>
+<meta name="description" content="Create a dreamy AI-imagined baby portrait from two photos. A keepsake made with love.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#171310;--panel:#211b18;--panel2:#29211d;--cream:#f4eadc;--muted:#b8a99a;--gold:#d5b77d;--gold2:#f0d9a8;--line:#514238;--rose:#a96f69}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.6}
+a{color:inherit}.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,6vw,88px);border-bottom:1px solid #ffffff17}
+.brand{font:600 27px "Cormorant Garamond",serif;letter-spacing:.03em}.brand span{color:var(--gold)}.lang{font-size:11px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.hero{min-height:600px;display:grid;place-items:center;text-align:center;padding:90px 20px 80px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#6d4d3b55,transparent 55%),linear-gradient(180deg,#171310,#1b1512)}
+.hero:before,.hero:after{content:"✧";position:absolute;color:#d5b77d55;font-size:36px}.hero:before{top:17%;left:13%}.hero:after{right:14%;bottom:22%;font-size:24px}
+.kicker{color:var(--gold);font-size:11px;letter-spacing:.32em;text-transform:uppercase}
+h1{font:500 clamp(54px,9vw,100px)/.95 "Cormorant Garamond",serif;max-width:900px;margin:24px auto 18px;letter-spacing:-.025em}
+h1 em{color:var(--gold2);font-weight:400}.hero p{max-width:610px;margin:0 auto;color:#c9bbae;font-size:17px}
+.cta{display:inline-block;margin-top:34px;padding:14px 28px;border:1px solid var(--gold);border-radius:2px;background:linear-gradient(135deg,#d9bd87,#b38c54);color:#211810;text-decoration:none;font-weight:700;letter-spacing:.04em;box-shadow:0 10px 30px #0005;transition:.2s}.cta:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.subline{margin-top:15px;color:#a99a8b;font-size:12px;letter-spacing:.06em}
+.wrap{max-width:1120px;margin:auto;padding:78px 22px}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font:500 clamp(38px,5vw,58px)/1 "Cormorant Garamond",serif;margin:12px 0}.section-head p{color:var(--muted);max-width:600px;margin:auto}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}.card{background:linear-gradient(145deg,#28211d,#201a17);border:1px solid var(--line);padding:30px;box-shadow:0 20px 55px #0003}
+.card h3{font:500 31px "Cormorant Garamond",serif;margin:0 0 20px;color:var(--gold2)}
+.field{margin:20px 0}.field label{display:block;font-size:13px;color:#e8ddcf;font-weight:600;margin-bottom:9px}
+input[type=file],select{width:100%;padding:14px;background:#171310;border:1px solid #675747;color:var(--cream);border-radius:2px;font:14px "DM Sans",sans-serif}
+input[type=file]::file-selector-button{background:#3a2e26;border:1px solid #7a674f;color:var(--cream);padding:8px 12px;margin-right:12px}
+.help{font-size:12px;color:#a99a8b;margin-top:7px}
+.options{display:flex;flex-wrap:wrap;gap:9px}.pill{border:1px solid #6a5949;padding:9px 14px;font-size:13px;color:#e7d9c8}.pill input{accent-color:var(--gold);margin-right:6px}
+.price{font:600 58px/.95 "Cormorant Garamond",serif;color:var(--gold2);margin:5px 0}.once{font-size:12px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.pay{display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#e0c58f,#b68e58);color:#20170f;padding:16px 18px;margin:24px 0 12px;font-weight:700;letter-spacing:.05em}
+.small{font-size:12px;color:#b8a99a}
+.goldline{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px 0}
+.steps{display:grid;gap:18px}.step{display:grid;grid-template-columns:34px 1fr;gap:12px}.num{width:32px;height:32px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:600 16px "Cormorant Garamond",serif}.step strong{font:500 22px "Cormorant Garamond",serif;color:var(--cream)}.step p{margin:1px 0;color:var(--muted);font-size:13px}
+.disclaimer{max-width:900px;margin:0 auto;background:#2b211b;border:1px solid #806b4d;padding:23px 26px;color:#d6c7b4;font-size:13px}.disclaimer strong{color:var(--gold2);letter-spacing:.04em}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}.promise div{border-top:1px solid var(--line);padding:16px 4px;color:var(--muted);font-size:12px}.promise b{display:block;color:var(--gold2);font:500 20px "Cormorant Garamond",serif}
+footer{border-top:1px solid #ffffff1a;text-align:center;padding:35px 20px;color:#958779;font-size:12px}footer .brand{color:var(--cream);margin-bottom:8px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.wrap{padding:58px 17px}.card{padding:23px}.hero{min-height:540px}.promise{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div><div class="brand">Our Little <span>Miracle</span> ♡</div><div class="lang">A keepsake imagined with love</div></div>
+  <div class="lang">English&nbsp; / &nbsp;हिंदी</div>
+</header>
+<section class="hero">
+  <div>
+    <div class="kicker">A beautiful little “what if”</div>
+    <h1>Your love story,<br><em>imagined in a little face.</em></h1>
+    <p>Bring two photos together and discover a dreamy, AI-created idea of what your future baby could look like. A little wonder to smile about and keep close.</p>
+    <a class="cta" href="#create">CREATE YOUR LITTLE MIRACLE&nbsp; →</a>
+    <div class="subline">A playful AI portrait · ₹99 per creation</div>
+  </div>
+</section>
+<main>
+<section class="wrap" id="create">
+  <div class="section-head"><div class="kicker">Your moment starts here</div><h2>Create a keepsake</h2><p>Choose your photos and preferences. Please use images only with the permission of the people shown.</p></div>
+  <div class="grid">
+    <div class="card">
+      <h3>01 — Your photographs</h3>
+      <div class="field"><label for="photo1">First partner's photo</label><input id="photo1" type="file" accept="image/*"><div class="help">A clear, front-facing portrait works best.</div></div>
+      <div class="field"><label for="photo2">Second partner's photo</label><input id="photo2" type="file" accept="image/*"><div class="help">Choose a photo you have permission to use.</div></div>
+      <div class="goldline"></div>
+      <h3>02 — Your imagination</h3>
+      <div class="field"><label>Portrait preference</label><div class="options">
+        <label class="pill"><input type="radio" name="baby" value="Baby boy">Baby boy</label>
+        <label class="pill"><input type="radio" name="baby" value="Baby girl">Baby girl</label>
+        <label class="pill"><input type="radio" name="baby" value="Surprise" checked>Surprise me</label>
+      </div></div>
+      <div class="field"><label for="look">Choose an artistic style</label><select id="look"><option>Dreamy, soft portrait</option><option>Natural studio portrait</option><option>Storybook-inspired illustration</option><option>Warm, timeless photograph</option></select></div>
+      <div class="small">This preview form is a design starter. Photo upload and AI generation are not connected yet.</div>
+    </div>
+    <aside class="card">
+      <h3>03 — Make it yours</h3>
+      <div class="price">₹99</div><div class="once">One AI portrait creation</div>
+      <a class="pay" href="https://razorpay.me/@amankumar2441" target="_blank" rel="noopener noreferrer">PAY ₹99 WITH RAZORPAY&nbsp; ↗</a>
+      <div class="small">You’ll be taken to the Razorpay payment page. Keep your payment confirmation for reference.</div>
+      <div class="goldline"></div>
+      <h3>How it works</h3>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><strong>Choose two photos</strong><p>Use clear pictures with consent from both people.</p></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Pick your style</strong><p>Choose a baby preference and the look you love.</p></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Let imagination bloom</strong><p>Once the full service is connected, your AI keepsake can be created.</p></div></div>
+      </div>
+      <div class="promise">
+        <div><b>Made with care</b>Thoughtful, romantic design</div>
+        <div><b>Just for fun</b>An imaginative keepsake</div>
+        <div><b>₹99</b>Simple one-time price</div>
+      </div>
+    </aside>
+  </div>
+</section>
+<section class="wrap" style="padding-top:0">
+  <div class="disclaimer"><strong>A gentle note — please read</strong><br>
+  This portrait is an AI-generated artistic prediction / imagination based on the photos and choices provided. <strong>It is not a surety, guarantee, scientific result, or genetic prediction.</strong> A real child's appearance cannot be reliably determined from these images. Results are for entertainment and personal keepsake purposes only.</div>
+</section>
+</main>
+<footer><div class="brand">Our Little <span style="color:var(--gold)">Miracle</span> ♡</div>
+A little imagination, wrapped in love.<br>AI-generated artwork is an artistic possibility, never a promise.
+</footer>
+</body>
+</html>
